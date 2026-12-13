@@ -1,0 +1,18 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this edition when using the MayaClerk compilation.",
+  "type": "dataset",
+  "title": "MayaClerk Open Law — The Last Four",
+  "authors": [
+    {
+      "family-names": "Persinger",
+      "given-names": "Michael Whitaker",
+      "affiliation": "MayaClerk, Inc."
+    }
+  ],
+  "version": "2026-Q4-initial",
+  "url": "https://mayaclerk.com/open-law/the-last-four/editions/2026-Q4-initial",
+  "doi": "10.5281/zenodo.25140410",
+  "date-released": "2026-12-12",
+  "abstract": "MayaClerk Open Law — The Last Four\nCompiled and published by Michael Whitaker Persinger\nFounder & CEO, MayaClerk, Inc.\nOriginal publication — December 2026\nmayaclerk.com/open-law\nCollection · 2026-Q4-initial · 2026-12-12\nhttps://mayaclerk.com/open-law/the-last-four/editions/2026-Q4-initial · https://doi.org/10.5281/zenodo.25140410"
+}
