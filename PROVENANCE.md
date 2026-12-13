@@ -31,7 +31,8 @@ Tennessee Code, statute text only, current through the 2025 session with the sig
 
 Source-check date: not independently recorded in this snapshot. Compilation and publication dates are distinct from legal effective dates. Supported effective dates are preserved per record; unsupported dates remain null.
 
-- https://unicourt.github.io/cic-code-tn/
+Statute text compiled by MayaClerk from public copies of the code and the enacted acts of the legislature. Section headings are from the public-domain 2020–2021 copy or from the adding act.
+
 - https://sos.tn.gov/
 
 ### Arkansas
@@ -40,7 +41,8 @@ Arkansas Code of 1987, statute text only, with the acts through the 2026 session
 
 Source-check date: not independently recorded in this snapshot. Compilation and publication dates are distinct from legal effective dates. Supported effective dates are preserved per record; unsupported dates remain null.
 
-- https://unicourt.github.io/cic-code-ar/
+Statute text compiled by MayaClerk from public copies of the code and the enacted acts of the legislature. Section headings are from the public-domain 2020–2021 copy or from the adding act.
+
 - https://arkleg.state.ar.us/
 
 ### Georgia
@@ -59,7 +61,8 @@ Mississippi Code of 1972, statute text only, current through the laws of the 202
 
 Source-check date: not independently recorded in this snapshot. Compilation and publication dates are distinct from legal effective dates. Supported effective dates are preserved per record; unsupported dates remain null.
 
-- https://unicourt.github.io/cic-code-ms/
+Statute text compiled by MayaClerk from public copies of the code and the enacted acts of the legislature. Section headings are from the public-domain 2020–2021 copy or from the adding act.
+
 - https://billstatus.ls.state.ms.us/
 
 ## Fidelity and reproducibility
