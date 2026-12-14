@@ -1,6 +1,6 @@
 # Rights and credits
 
-MayaClerk Open Law — The Last Four
+MayaClerk Open Law — United States Statutes
 
 Compiled and published by Michael Whitaker Persinger  
 Founder & CEO, MayaClerk, Inc.  
@@ -11,7 +11,7 @@ mayaclerk.com/open-law
 
 MayaClerk does not claim ownership of the underlying enacted law. The statutes retain their existing legal status and applicable source rights. This compilation does not impose an attribution requirement on public-domain statutory text or apply a new blanket license to upstream material. Existing third-party terms and acknowledgments remain applicable.
 
-Source acknowledgments: Public.Resource.Org and its public mirrors; the relevant state legislatures and official signed enactments; Georgia Commons (Georgia Civic Data). The manifest lists edition sources, and each record preserves its supported public source URL. This edition contains the current active statutory records served by MayaClerk, with their statutory text unchanged.
+Source acknowledgments: the relevant state legislatures and official signed enactments; Public.Resource.Org for section headings and row details in the Tennessee, Arkansas and Mississippi compilations; Georgia Commons (Georgia Civic Data). The manifest lists edition sources, and each record preserves its supported public source URL. This edition contains the current active statutory records served by MayaClerk, with their statutory text unchanged.
 
 ## Original reader code — MIT
 
@@ -27,7 +27,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## Eligible original documentation and compilation contributions — CC BY 4.0
 
-Eligible original documentation and any protectable original compilation contributions created for MayaClerk Open Law — The Last Four are licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/ . This grant applies only to rights Michael Whitaker Persinger / MayaClerk, Inc. can license. It does not cover the underlying statutes, pre-existing third-party material or reserved branding.
+Eligible original documentation and any protectable original compilation contributions created for MayaClerk Open Law — United States Statutes are licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/ . This grant applies only to rights Michael Whitaker Persinger / MayaClerk, Inc. can license. It does not cover the underlying statutes, pre-existing third-party material or reserved branding.
 
 Credit Michael Whitaker Persinger as compiler, identify MayaClerk, Inc. as publisher, link the license and edition, and indicate changes as required by CC BY 4.0. Use CITATION.cff, CITATION.txt or CITATION.bib to cite the dataset edition. Keep dataset attribution separate from legal citations to individual statutes.
 

@@ -1,9 +1,9 @@
-Michael Whitaker Persinger. MayaClerk Open Law — The Last Four (2026-Q4-initial). MayaClerk, Inc. 2026-12-12. https://doi.org/10.5281/zenodo.25140410
+Michael Whitaker Persinger. MayaClerk Open Law — United States Statutes (2026-Q4). MayaClerk, Inc. 2026-12-13. https://doi.org/10.5281/zenodo.25165616
 
-MayaClerk Open Law — The Last Four
+MayaClerk Open Law — United States Statutes
 Compiled and published by Michael Whitaker Persinger
 Founder & CEO, MayaClerk, Inc.
 Original publication — December 2026
 mayaclerk.com/open-law
-Collection · 2026-Q4-initial · 2026-12-12
-https://mayaclerk.com/open-law/the-last-four/editions/2026-Q4-initial · https://doi.org/10.5281/zenodo.25140410
+Collection · 2026-Q4 · 2026-12-13
+https://github.com/mpersinger87/mayaclerk-open-law/releases/tag/51-jurisdictions-2026-Q4 · https://doi.org/10.5281/zenodo.25165616

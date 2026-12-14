@@ -1,12 +1,12 @@
 # Verify this edition
 
-MayaClerk Open Law — The Last Four  
+MayaClerk Open Law — United States Statutes  
 Compiled and published by Michael Whitaker Persinger  
 Founder & CEO, MayaClerk, Inc.  
 Original publication — December 2026  
 mayaclerk.com/open-law  
-Collection · 2026-Q4-initial · 2026-12-12  
-https://mayaclerk.com/open-law/the-last-four/editions/2026-Q4-initial · https://doi.org/10.5281/zenodo.25140410
+Collection · 2026-Q4 · 2026-12-13  
+https://github.com/mpersinger87/mayaclerk-open-law/releases/tag/51-jurisdictions-2026-Q4 · https://doi.org/10.5281/zenodo.25165616
 
 ## Files and archives
 
@@ -27,8 +27,8 @@ Each archive's internal SHA256SUMS covers every other member. The collection's o
 After publication, use the official GitHub CLI:
 
 ```text
-gh release verify last-four-2026-Q4-initial --repo mpersinger87/mayaclerk-open-law
-gh release verify-asset last-four-2026-Q4-initial filename --repo mpersinger87/mayaclerk-open-law
+gh release verify 51-jurisdictions-2026-Q4 --repo mpersinger87/mayaclerk-open-law
+gh release verify-asset 51-jurisdictions-2026-Q4 filename --repo mpersinger87/mayaclerk-open-law
 ```
 
 The workflow enables GitHub immutable releases before publication, verifies the exact tag commit, and checks the generated attestation and every asset. The compiler credit is inside the hashed files, so changing or removing it changes their hashes. A hash alone is not a personal digital signature. The release attestation establishes the repository and immutable release association; the DOI identifies the academic dataset record.
@@ -41,6 +41,6 @@ Shared statutory wording does not by itself identify the compiler or establish m
 
 ## Permanent academic citation
 
-Michael Whitaker Persinger. MayaClerk Open Law — The Last Four (2026-Q4-initial). MayaClerk, Inc. 2026-12-12. https://doi.org/10.5281/zenodo.25140410
+Michael Whitaker Persinger. MayaClerk Open Law — United States Statutes (2026-Q4). MayaClerk, Inc. 2026-12-13. https://doi.org/10.5281/zenodo.25165616
 
 CITATION.cff supplies GitHub's built-in citation metadata. CITATION.bib and CITATION.txt provide additional citation formats. Each quarterly edition and correction receives a version DOI within the same Zenodo record family. Earlier citations and downloads remain valid.

@@ -2,7 +2,7 @@
   "cff-version": "1.2.0",
   "message": "Please cite this edition when using the MayaClerk compilation.",
   "type": "dataset",
-  "title": "MayaClerk Open Law — The Last Four",
+  "title": "MayaClerk Open Law — United States Statutes",
   "authors": [
     {
       "family-names": "Persinger",
@@ -10,9 +10,9 @@
       "affiliation": "MayaClerk, Inc."
     }
   ],
-  "version": "2026-Q4-initial",
-  "url": "https://mayaclerk.com/open-law/the-last-four/editions/2026-Q4-initial",
-  "doi": "10.5281/zenodo.25140410",
-  "date-released": "2026-12-12",
-  "abstract": "MayaClerk Open Law — The Last Four\nCompiled and published by Michael Whitaker Persinger\nFounder & CEO, MayaClerk, Inc.\nOriginal publication — December 2026\nmayaclerk.com/open-law\nCollection · 2026-Q4-initial · 2026-12-12\nhttps://mayaclerk.com/open-law/the-last-four/editions/2026-Q4-initial · https://doi.org/10.5281/zenodo.25140410"
+  "version": "2026-Q4",
+  "url": "https://github.com/mpersinger87/mayaclerk-open-law/releases/tag/51-jurisdictions-2026-Q4",
+  "doi": "10.5281/zenodo.25165616",
+  "date-released": "2026-12-13",
+  "abstract": "MayaClerk Open Law — United States Statutes\nCompiled and published by Michael Whitaker Persinger\nFounder & CEO, MayaClerk, Inc.\nOriginal publication — December 2026\nmayaclerk.com/open-law\nCollection · 2026-Q4 · 2026-12-13\nhttps://github.com/mpersinger87/mayaclerk-open-law/releases/tag/51-jurisdictions-2026-Q4 · https://doi.org/10.5281/zenodo.25165616"
 }
