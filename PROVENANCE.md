@@ -1,6 +1,6 @@
 # Provenance
 
-MayaClerk Open Law — United States Statutes  
+MayaClerk Open Law — U.S. State Codes (All 50 States and D.C.)  
 Compiled and published by Michael Whitaker Persinger  
 Founder & CEO, MayaClerk, Inc.  
 Original publication — December 2026  
@@ -497,7 +497,7 @@ Reader files use an independent local lexical index, browser built-ins and no re
 
 ## Attribution and rights
 
-Michael Whitaker Persinger. MayaClerk Open Law — United States Statutes (2026-Q4). MayaClerk, Inc. 2026-12-13. https://doi.org/10.5281/zenodo.25165616
+Michael Whitaker Persinger. MayaClerk Open Law — U.S. State Codes (All 50 States and D.C.) (2026-Q4). MayaClerk, Inc. 2026-12-13. https://doi.org/10.5281/zenodo.25165616
 
 Michael Whitaker Persinger is credited as compiler of this edition. MayaClerk, Inc. is its publisher. RIGHTS.md separates enacted law, eligible original documentation and compilation contributions, MIT-licensed reader code, and reserved branding. The DOI and release history document the published dataset; they do not claim ownership of the underlying statutes.
 

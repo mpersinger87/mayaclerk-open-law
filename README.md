@@ -1,6 +1,6 @@
-# MayaClerk Open Law — United States Statutes
+# MayaClerk Open Law — U.S. State Codes (All 50 States and D.C.)
 
-MayaClerk Open Law — United States Statutes  
+MayaClerk Open Law — U.S. State Codes (All 50 States and D.C.)  
 Compiled and published by Michael Whitaker Persinger  
 Founder & CEO, MayaClerk, Inc.  
 Original publication — December 2026  
@@ -76,7 +76,7 @@ No account, installation or local server is required. The named state ZIPs are t
 
 ## Cite and credit the compilation
 
-Michael Whitaker Persinger. MayaClerk Open Law — United States Statutes (2026-Q4). MayaClerk, Inc. 2026-12-13. https://doi.org/10.5281/zenodo.25165616
+Michael Whitaker Persinger. MayaClerk Open Law — U.S. State Codes (All 50 States and D.C.) (2026-Q4). MayaClerk, Inc. 2026-12-13. https://doi.org/10.5281/zenodo.25165616
 
 [CITATION.cff](CITATION.cff) · [BibTeX](CITATION.bib) · [Plain-text citation](CITATION.txt)
 

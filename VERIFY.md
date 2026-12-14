@@ -1,6 +1,6 @@
 # Verify this edition
 
-MayaClerk Open Law — United States Statutes  
+MayaClerk Open Law — U.S. State Codes (All 50 States and D.C.)  
 Compiled and published by Michael Whitaker Persinger  
 Founder & CEO, MayaClerk, Inc.  
 Original publication — December 2026  
@@ -41,6 +41,6 @@ Shared statutory wording does not by itself identify the compiler or establish m
 
 ## Permanent academic citation
 
-Michael Whitaker Persinger. MayaClerk Open Law — United States Statutes (2026-Q4). MayaClerk, Inc. 2026-12-13. https://doi.org/10.5281/zenodo.25165616
+Michael Whitaker Persinger. MayaClerk Open Law — U.S. State Codes (All 50 States and D.C.) (2026-Q4). MayaClerk, Inc. 2026-12-13. https://doi.org/10.5281/zenodo.25165616
 
 CITATION.cff supplies GitHub's built-in citation metadata. CITATION.bib and CITATION.txt provide additional citation formats. Each quarterly edition and correction receives a version DOI within the same Zenodo record family. Earlier citations and downloads remain valid.

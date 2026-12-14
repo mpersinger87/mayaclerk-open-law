@@ -1,4 +1,4 @@
-MayaClerk Open Law — United States Statutes
+MayaClerk Open Law — U.S. State Codes (All 50 States and D.C.)
 Compiled and published by Michael Whitaker Persinger
 Founder & CEO, MayaClerk, Inc.
 Original publication — December 2026

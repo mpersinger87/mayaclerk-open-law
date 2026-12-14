@@ -1,6 +1,6 @@
 # Rights and credits
 
-MayaClerk Open Law — United States Statutes
+MayaClerk Open Law — U.S. State Codes (All 50 States and D.C.)
 
 Compiled and published by Michael Whitaker Persinger  
 Founder & CEO, MayaClerk, Inc.  
@@ -27,7 +27,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## Eligible original documentation and compilation contributions — CC BY 4.0
 
-Eligible original documentation and any protectable original compilation contributions created for MayaClerk Open Law — United States Statutes are licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/ . This grant applies only to rights Michael Whitaker Persinger / MayaClerk, Inc. can license. It does not cover the underlying statutes, pre-existing third-party material or reserved branding.
+Eligible original documentation and any protectable original compilation contributions created for MayaClerk Open Law — U.S. State Codes (All 50 States and D.C.) are licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/ . This grant applies only to rights Michael Whitaker Persinger / MayaClerk, Inc. can license. It does not cover the underlying statutes, pre-existing third-party material or reserved branding.
 
 Credit Michael Whitaker Persinger as compiler, identify MayaClerk, Inc. as publisher, link the license and edition, and indicate changes as required by CC BY 4.0. Use CITATION.cff, CITATION.txt or CITATION.bib to cite the dataset edition. Keep dataset attribution separate from legal citations to individual statutes.
 
